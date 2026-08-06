@@ -85,14 +85,14 @@
 
 **Description:** Hazard Tape
 
-
-
 # Jumpsuits
 
-
 Shift + right click to put a jumpsuit on yourself.
+
 Shift + right click with an empty hand while wearing a jumpsuit to take the jumpsuit off yourself.
+
 Right click a player with a jumpsuit to put it on them.
+
 Right click a player wearing a jumpsuit with an empty hand to take it off them.
 
 
