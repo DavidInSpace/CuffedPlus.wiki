@@ -3,7 +3,7 @@
 
 ## Wooden Cuffs
 
-Wooden Cuffs Recipe:
+Wooden Cuffs Recipe:                                                                Wooden Cuffs Key Recipe:
 
 <img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/e4136924-c9de-47a7-ae1f-ce5fc3e1a365" />
 Wooden Cuffs Key Recipe:
