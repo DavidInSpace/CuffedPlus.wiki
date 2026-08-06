@@ -68,11 +68,21 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 999999999
+**Durability:** 
 
 **How to remove**: Bedrock Cuffs Key
 
 **Description:** Basic bedrock cuffs handcuffs.
+
+## Hazard Tape
+
+**Restraint Type:** Arm Restraint, Leg Restraint, Head Restraint
+
+**Durability:** 20
+
+**How to remove**: Shears
+
+**Description:** Hazard Tape
 
 
 # Jumpsuits
