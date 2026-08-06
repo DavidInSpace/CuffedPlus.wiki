@@ -105,9 +105,9 @@ Here you can find what each modifier does, for information on how to use modifie
 ### Lock Modifier
 **Levels:**
 
-**1.** Turns in to survival mode.
+**1.** Jumpsuit can be locked.
 
-**Description:** 
+**Description:** Jumpsuits with this modifier can be locked on players using the jumpsuit key right click a player to lock and unlock their jumpsuit, shift + right click to lock and unlock your own jumpsuit. Locked jumpsuits won't drop on death (can be disabled in the config)
 
 ### Highlighted Modifier
 
@@ -115,6 +115,6 @@ Here you can find what each modifier does, for information on how to use modifie
 
 **1.** Glowing
 
-**Description:** Player wearing a restraint with this modifier will glow as if they have the glowing effect.
+**Description:** Player wearing a jumpsuit with this modifier will glow as if they have the glowing effect.
 
 Here you can find what each item does and what attributes they have.
