@@ -5,7 +5,11 @@
 
 Crafting Recipe:
 
-<img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/9937f0a2-70a9-41f8-9992-6fef05552996" />
+<img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/e4136924-c9de-47a7-ae1f-ce5fc3e1a365" />
+
+Durability: 15
+
+Description: None
 
 ## Golden Cuffs
 ## Emerald Cuffs
@@ -14,6 +18,8 @@ Crafting Recipe:
 
 
 ## Bedrock Cuffs
+<img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/e4136924-c9de-47a7-ae1f-ce5fc3e1a365" />
+
 
 
 
