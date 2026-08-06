@@ -71,6 +71,19 @@
 
 Here you can find what each modifier does, for information on how to use modifiers look [here](https://github.com/DavidInSpace/CuffedPlus/wiki/Mechanics#modifiers)
 
+## Restraint Modifiers
+
+### Saturation Modifier
+
+### Hunger Modifier
+
+### Anti-God Modifier
+
+## Jumpsuit Modifiers
+
+### Lock Modifier
+
+### Highlighted Modifier
 
 
 Here you can find what each item does and what attributes they have.
