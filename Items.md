@@ -75,15 +75,26 @@ Here you can find what each modifier does, for information on how to use modifie
 
 ### Saturation Modifier
 
-**Levels: **
+**Levels:**
 **1.** Wearer wont loose hunger.
 
 **Description:** Players wearing a restraint with this modifier will never loose hunger.
 
 
 ### Hunger Modifier
+**Levels:**
+**1.** 
+
+**Description:** 
+
+
 
 ### Anti-God Modifier
+**Levels:**
+**1.** Turns in to survival mode.
+**2.** Turns in to survival mode without ability to go back.
+
+**Description:** When putting a restraint with this modifier on a player who is currently in creative mode they will be turned in to survival if the restraint has level 2 modifier applied the player wont be able to go back in to creative mode while wearing the restraint
 
 ## Jumpsuit Modifiers
 
