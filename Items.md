@@ -75,8 +75,11 @@ Here you can find what each modifier does, for information on how to use modifie
 
 ### Saturation Modifier
 
-* Levels:
-> e
+**Levels: **
+**1.** Wearer wont loose hunger.
+
+**Description:** Players wearing a restraint with this modifier will never loose hunger.
+
 
 ### Hunger Modifier
 
