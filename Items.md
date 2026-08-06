@@ -7,9 +7,10 @@ Crafting Recipe:
 
 <img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/e4136924-c9de-47a7-ae1f-ce5fc3e1a365" />
 
-Durability: 15
 
-Description: None
+**Durability:** 15
+
+**Description:** Basic wooden handcuffs.
 
 ## Golden Cuffs
 ## Emerald Cuffs
