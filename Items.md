@@ -103,8 +103,18 @@ Here you can find what each modifier does, for information on how to use modifie
 ## Jumpsuit Modifiers
 
 ### Lock Modifier
+**Levels:**
+
+**1.** Turns in to survival mode.
+
+**Description:** 
 
 ### Highlighted Modifier
 
+**Levels:**
+
+**1.** Glowing
+
+**Description:** Player wearing a restraint with this modifier will glow as if they have the glowing effect.
 
 Here you can find what each item does and what attributes they have.
