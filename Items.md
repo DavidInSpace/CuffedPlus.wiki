@@ -69,6 +69,8 @@
 
 # Modifiers
 
+Read about how to use modifiers here
+
 
 
 Here you can find what each item does and what attributes they have.
