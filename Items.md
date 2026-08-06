@@ -75,6 +75,7 @@
 **Description:** Basic bedrock cuffs handcuffs.
 
 ## Hazard Tape
+<img width="358" height="172" alt="HazardTapeRecipe" src="https://github.com/user-attachments/assets/57a73fe6-ad98-46c2-b554-cf95ed048a4b" />
 
 **Restraint Type:** Arm Restraint, Leg Restraint, Head Restraint
 
@@ -85,7 +86,14 @@
 **Description:** Hazard Tape
 
 
+
 # Jumpsuits
+
+<img width="358" height="172" alt="PrisonJumpsuit1" src="https://github.com/user-attachments/assets/fcbe41fe-6e58-4d5f-b6a7-41369d2025d7" />
+<img width="358" height="172" alt="PrisonJumpsuit2" src="https://github.com/user-attachments/assets/78a2f326-3ef1-4c10-8fc4-3b662a08c24f" />
+<img width="358" height="172" alt="PrisonJumpsuit3" src="https://github.com/user-attachments/assets/d8205219-fa8e-433a-8838-a0552e6bd449" />
+<img width="358" height="172" alt="DClassJumpsuitRecipe" src="https://github.com/user-attachments/assets/424756a6-86a5-41c6-a871-56aa639c27fd" />
+
 
 # Modifiers
 
@@ -108,7 +116,6 @@ Here you can find what each modifier does, for information on how to use modifie
 **1.** 
 
 **Description:** 
-
 
 
 ### Anti-God Modifier
