@@ -3,7 +3,6 @@
 
 
 ## Wooden Cuffs
-
 <img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/e4136924-c9de-47a7-ae1f-ce5fc3e1a365" />
 <img width="358" height="172" alt="WoodenCuffsKeyRecipe" src="https://github.com/user-attachments/assets/919d699f-bbe6-4fa6-ac2e-329ad86928b2" />
 
@@ -13,28 +12,57 @@
 
 **Description:** Basic wooden handcuffs.
 
+
 ## Golden Cuffs
 <img width="358" height="172" alt="GoldenCuffsRecipe" src="https://github.com/user-attachments/assets/0e9082b8-f394-4b59-9dcd-51e9b9795457" />
 <img width="358" height="172" alt="GoldenKeyRecipe" src="https://github.com/user-attachments/assets/4c0b157d-f383-4790-b9c8-66b0bbfd5d69" />
 
+**Durability:** 5
+
+**How to remove**: Golden Cuffs Key
+
+**Description:** Basic golden handcuffs.
 
 
 ## Emerald Cuffs
 <img width="358" height="172" alt="EmeraldCuffRecipe" src="https://github.com/user-attachments/assets/8e331452-9976-4220-bac0-07f30121b43b" />
-
 <img width="358" height="172" alt="EmeraldKeyRecipe" src="https://github.com/user-attachments/assets/227ff305-c5eb-4b76-9910-f84f2a8a4668" />
 
+**Durability:** 40
+
+**How to remove**: Emerald Cuffs Key
+
+**Description:** Basic emerald handcuffs.
 
 ## Diamond Cuffs
 <img width="358" height="172" alt="DiamondCuffsRecipe" src="https://github.com/user-attachments/assets/f9b98a01-db8a-42d3-b688-0a1cd6515ed8" />
 <img width="358" height="172" alt="DiamondKeyRecipe" src="https://github.com/user-attachments/assets/ed538349-c7a0-4251-a756-c700f1ba68b3" />
 
+**Durability:** 60
+
+**How to remove**: Diamond Cuffs Key
+
+**Description:** Basic diamond handcuffs.
 
 ## Netherite Cuffs
+<img width="358" height="172" alt="NetheriteCuffsRecipe" src="https://github.com/user-attachments/assets/ed9d73bc-c0d1-4af1-a211-21471dc3513b" />
+<img width="358" height="172" alt="NetheriteKeyRecipe" src="https://github.com/user-attachments/assets/abf4b979-96fc-4b35-97cc-df3f1b878e0c" />
 
+**Durability:** 80
+
+**How to remove**: Netherite Cuffs Key
+
+**Description:** Basic netherite cuffs handcuffs.
 
 ## Bedrock Cuffs
+<img width="358" height="172" alt="BedrockCuffsRecipe" src="https://github.com/user-attachments/assets/f6efcbd2-1145-48a0-8ae7-335cbe0a1278" />
+<img width="358" height="172" alt="BedrockKeyRecipe" src="https://github.com/user-attachments/assets/b909d3ae-2519-4bf2-b445-8134681fc763" />
 
+**Durability:** 999999999
+
+**How to remove**: Bedrock Cuffs Key
+
+**Description:** Basic bedrock cuffs handcuffs.
 
 
 # Jumpsuits
