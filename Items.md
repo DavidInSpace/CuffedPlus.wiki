@@ -89,6 +89,13 @@
 
 # Jumpsuits
 
+
+Shift + right click to put a jumpsuit on yourself.
+Shift + right click with an empty hand while wearing a jumpsuit to take the jumpsuit off yourself.
+Right click a player with a jumpsuit to put it on them.
+Right click a player wearing a jumpsuit with an empty hand to take it off them.
+
+
 <img width="358" height="172" alt="PrisonJumpsuit1" src="https://github.com/user-attachments/assets/fcbe41fe-6e58-4d5f-b6a7-41369d2025d7" />
 <img width="358" height="172" alt="PrisonJumpsuit2" src="https://github.com/user-attachments/assets/78a2f326-3ef1-4c10-8fc4-3b662a08c24f" />
 <img width="358" height="172" alt="PrisonJumpsuit3" src="https://github.com/user-attachments/assets/d8205219-fa8e-433a-8838-a0552e6bd449" />
