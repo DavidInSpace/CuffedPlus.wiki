@@ -76,6 +76,7 @@ Here you can find what each modifier does, for information on how to use modifie
 ### Saturation Modifier
 
 **Levels:**
+
 **1.** Wearer wont loose hunger.
 
 **Description:** Players wearing a restraint with this modifier will never loose hunger.
@@ -83,6 +84,7 @@ Here you can find what each modifier does, for information on how to use modifie
 
 ### Hunger Modifier
 **Levels:**
+
 **1.** 
 
 **Description:** 
@@ -91,6 +93,7 @@ Here you can find what each modifier does, for information on how to use modifie
 
 ### Anti-God Modifier
 **Levels:**
+
 **1.** Turns in to survival mode.
 **2.** Turns in to survival mode without ability to go back.
 
