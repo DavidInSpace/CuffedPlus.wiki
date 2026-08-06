@@ -6,6 +6,8 @@
 <img width="358" height="172" alt="WoodenCuffsRecipe" src="https://github.com/user-attachments/assets/e4136924-c9de-47a7-ae1f-ce5fc3e1a365" />
 <img width="358" height="172" alt="WoodenCuffsKeyRecipe" src="https://github.com/user-attachments/assets/919d699f-bbe6-4fa6-ac2e-329ad86928b2" />
 
+**Restraint Type:** Arm Restraint, Leg Restraint
+
 **Durability:** 15
 
 **How to remove**: Wooden Cuffs Key
@@ -16,6 +18,8 @@
 ## Golden Cuffs
 <img width="358" height="172" alt="GoldenCuffsRecipe" src="https://github.com/user-attachments/assets/0e9082b8-f394-4b59-9dcd-51e9b9795457" />
 <img width="358" height="172" alt="GoldenKeyRecipe" src="https://github.com/user-attachments/assets/4c0b157d-f383-4790-b9c8-66b0bbfd5d69" />
+
+**Restraint Type:** Arm Restraint, Leg Restraint
 
 **Durability:** 5
 
@@ -38,6 +42,8 @@
 <img width="358" height="172" alt="DiamondCuffsRecipe" src="https://github.com/user-attachments/assets/f9b98a01-db8a-42d3-b688-0a1cd6515ed8" />
 <img width="358" height="172" alt="DiamondKeyRecipe" src="https://github.com/user-attachments/assets/ed538349-c7a0-4251-a756-c700f1ba68b3" />
 
+**Restraint Type:** Arm Restraint, Leg Restraint
+
 **Durability:** 60
 
 **How to remove**: Diamond Cuffs Key
@@ -48,6 +54,8 @@
 <img width="358" height="172" alt="NetheriteCuffsRecipe" src="https://github.com/user-attachments/assets/ed9d73bc-c0d1-4af1-a211-21471dc3513b" />
 <img width="358" height="172" alt="NetheriteKeyRecipe" src="https://github.com/user-attachments/assets/abf4b979-96fc-4b35-97cc-df3f1b878e0c" />
 
+**Restraint Type:** Arm Restraint, Leg Restraint
+
 **Durability:** 80
 
 **How to remove**: Netherite Cuffs Key
@@ -57,6 +65,8 @@
 ## Bedrock Cuffs
 <img width="358" height="172" alt="BedrockCuffsRecipe" src="https://github.com/user-attachments/assets/f6efcbd2-1145-48a0-8ae7-335cbe0a1278" />
 <img width="358" height="172" alt="BedrockKeyRecipe" src="https://github.com/user-attachments/assets/b909d3ae-2519-4bf2-b445-8134681fc763" />
+
+**Restraint Type:** Arm Restraint, Leg Restraint
 
 **Durability:** 999999999
 
