@@ -2,6 +2,11 @@
 # Restraints
 
 ## Wooden Cuffs
+## Golden Cuffs
+## Emerald Cuffs
+## Diamond Cuffs
+## Netherite Cuffs
+## Bedrock Cuffs
 
 
 
