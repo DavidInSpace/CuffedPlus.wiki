@@ -69,7 +69,7 @@
 
 # Modifiers
 
-Read about how to use modifiers here
+Here you can find what each modifier does, for information on how to use modifiers look [here](https://github.com/DavidInSpace/CuffedPlus/wiki/Mechanics#modifiers)
 
 
 
