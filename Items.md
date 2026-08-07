@@ -8,7 +8,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 15
+**Durability:** 150
 
 **How to remove**: Wooden Cuffs Key
 
@@ -21,7 +21,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 5
+**Durability:** 50
 
 **How to remove**: Golden Cuffs Key
 
@@ -32,7 +32,7 @@
 <img width="358" height="172" alt="EmeraldCuffRecipe" src="https://github.com/user-attachments/assets/8e331452-9976-4220-bac0-07f30121b43b" />
 <img width="358" height="172" alt="EmeraldKeyRecipe" src="https://github.com/user-attachments/assets/227ff305-c5eb-4b76-9910-f84f2a8a4668" />
 
-**Durability:** 40
+**Durability:** 1200
 
 **How to remove**: Emerald Cuffs Key
 
@@ -44,7 +44,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 60
+**Durability:** 1999
 
 **How to remove**: Diamond Cuffs Key
 
@@ -56,7 +56,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 80
+**Durability:** 2999
 
 **How to remove**: Netherite Cuffs Key
 
@@ -79,7 +79,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint, Head Restraint
 
-**Durability:** 20
+**Durability:** 200
 
 **How to remove**: Shears
 
