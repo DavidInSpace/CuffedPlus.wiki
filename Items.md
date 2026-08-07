@@ -146,9 +146,10 @@ Here you can find what each modifier does, for information on how to use modifie
 ### Hunger Modifier
 **Levels:**
 
-**1.** 
+**1.** Wearer looses hunger even if standing still
+**2.** Each level doubles the speed of hunger loss
 
-**Description:** 
+**Description:** While wearing a restraint with this modifier the player will loose hunger even if standing still
 
 
 ### Anti-God Modifier
