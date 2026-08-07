@@ -68,7 +68,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 
+**Durability: 99999999** 
 
 **How to remove**: Bedrock Cuffs Key
 
