@@ -6,6 +6,7 @@ Roles can be given to players to identify what role they server. Roles aren't ju
 There is an array of commands to manage roles:
 
 `/cuffed plus roles set [player] [prisoner|officer|none]` Give the role to a player. None removes all roles.
+
 `/cuffed plus roles get [player]` Displays the roles a player has in chat.
 
 
