@@ -101,6 +101,7 @@ Right click a player wearing a jumpsuit with an empty hand to take it off them.
 <img width="358" height="172" alt="PrisonJumpsuit3" src="https://github.com/user-attachments/assets/d8205219-fa8e-433a-8838-a0552e6bd449" />
 <img width="358" height="172" alt="DClassJumpsuitRecipe" src="https://github.com/user-attachments/assets/424756a6-86a5-41c6-a871-56aa639c27fd" />
 
+# Jumpsuits
 
 # Modifiers
 
@@ -134,14 +135,14 @@ Here you can find what each modifier does, for information on how to use modifie
 
 **Description:** When putting a restraint with this modifier on a player who is currently in creative mode they will be turned in to survival if the restraint has level 2 modifier applied the player wont be able to go back in to creative mode while wearing the restraint
 
-## Jumpsuit Modifiers
+## Jumpsuit & Ankle Monitor Modifiers
 
 ### Lock Modifier
 **Levels:**
 
-**1.** Jumpsuit can be locked.
+**1.** Jumpsuit/Ankle Monitors can be locked.
 
-**Description:** Jumpsuits with this modifier can be locked on players using the jumpsuit key right click a player to lock and unlock their jumpsuit, shift + right click to lock and unlock your own jumpsuit. Locked jumpsuits won't drop on death (can be disabled in the config)
+**Description:** Jumpsuits/Ankle Monitors with this modifier can be locked on players using the jumpsuit key right click a player to lock and unlock their jumpsuit, shift + right click to lock and unlock your own jumpsuit. Locked jumpsuits won't drop on death (can be disabled in the config)
 
 ### Highlighted Modifier
 
@@ -149,6 +150,6 @@ Here you can find what each modifier does, for information on how to use modifie
 
 **1.** Glowing
 
-**Description:** Player wearing a jumpsuit with this modifier will glow as if they have the glowing effect.
+**Description:** Player wearing a jumpsuit/ankle modifier with this modifier will glow as if they have the glowing effect.
 
 Here you can find what each item does and what attributes they have.
