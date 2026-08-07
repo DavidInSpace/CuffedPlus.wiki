@@ -117,13 +117,13 @@ Right click a player wearing the ankle monitor with an empty hand to take it off
 <img width="358" height="172" alt="AnkleMonitorRecipe" src="https://github.com/user-attachments/assets/3ef96de8-e58e-423b-8b9c-f9edaf279280" />
 
 ## Ankle Monitor Tracker
-Shift + right click with the tracker in your hand to put it on yourself.
+Shift + right click while wearing an ankle monitor with the tracker in your hand to bind it to yourself.
 
-Shift + right click with an empty hand while wearing the ankle monitor to take the it off yourself.
+Shift + right click while wearing an ankle monitor with the tracker in your hand to unbind it to yourself.
 
-Right click a player with the ankle monitor to put it on them.
+Right click a player wearing an ankle monitor with the tracker to bind it to them.
 
-Right click a player wearing the ankle monitor with an empty hand to take it off them.
+Right click a player wearing an bound ankle monitor with the tracker which is bound to the ankle monitor to unbind it to them.
 
 <img width="358" height="172" alt="TrackerRecipe" src="https://github.com/user-attachments/assets/379868ba-2aa0-4418-9efe-846d9d13b682" />
 
