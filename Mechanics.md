@@ -11,10 +11,8 @@ Use following commands to manage roles:
 
 
 # Modifiers
-Modifiers are applied in a smithing table.
+Modifiers are applied to items using a smithing table.
 
-## Apply & Remove Modifier
-Modifiers are applied in a smithing table. To apply a modifier you will need to put the modifier, the item and a diamond in to the smithing table.
+To add a modifier you will need to put the modifier, the item and a **diamond** in to a smithing table which will output the item with the modifier applied to it. If a modifier has multiple levels applying the same modifier more then once to an item will rise its level.
 
-
-## Modifier Levels
+To remove a modifier you will need to put the modifier, the item and a **netherite scrap** in to a smithing table which will output the item with the modifier removed or its level lowered if the modifier has multiple levels
