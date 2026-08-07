@@ -89,9 +89,9 @@
 
 # Jumpsuits
 
-Shift + right click to put a jumpsuit on yourself.
+Shift + right click with a jumpsuit in your hand to put a jumpsuit on yourself.
 
-Shift + right click with an empty hand while wearing a jumpsuit to take the jumpsuit off yourself.
+Shift + right click with an empty hand while wearing a jumpsuit to take it off yourself.
 
 Right click a player with a jumpsuit to put it on them.
 
@@ -103,10 +103,28 @@ Right click a player wearing a jumpsuit with an empty hand to take it off them.
 <img width="358" height="172" alt="PrisonJumpsuit3" src="https://github.com/user-attachments/assets/d8205219-fa8e-433a-8838-a0552e6bd449" />
 <img width="358" height="172" alt="DClassJumpsuitRecipe" src="https://github.com/user-attachments/assets/424756a6-86a5-41c6-a871-56aa639c27fd" />
 
-# Ankle Monitor
+# Ankle Monitor & Ankle Monitor Tracker
 
+## Ankle Monitor
+Shift + right click with the ankle monitor in your hand to put it on yourself.
+
+Shift + right click with an empty hand while wearing the ankle monitor to take it off yourself.
+
+Right click a player with the ankle monitor to put it on them.
+
+Right click a player wearing the ankle monitor with an empty hand to take it off them.
 
 <img width="358" height="172" alt="AnkleMonitorRecipe" src="https://github.com/user-attachments/assets/3ef96de8-e58e-423b-8b9c-f9edaf279280" />
+
+## Ankle Monitor Tracker
+Shift + right click with the tracker in your hand to put it on yourself.
+
+Shift + right click with an empty hand while wearing the ankle monitor to take the it off yourself.
+
+Right click a player with the ankle monitor to put it on them.
+
+Right click a player wearing the ankle monitor with an empty hand to take it off them.
+
 <img width="358" height="172" alt="TrackerRecipe" src="https://github.com/user-attachments/assets/379868ba-2aa0-4418-9efe-846d9d13b682" />
 
 
