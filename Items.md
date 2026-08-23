@@ -173,3 +173,9 @@ Here you can find what each modifier does, for information on how to use modifie
 **Description:** Player wearing a jumpsuit/ankle modifier with this modifier will glow as if they have the glowing effect.
 
 Here you can find what each item does and what attributes they have.
+
+# Time Lock
+
+Set the time for the time lock using **"/cuffed plus time_lock set [seconds] [minutes] [hours]**
+
+Right click a restraint on a player with the time
