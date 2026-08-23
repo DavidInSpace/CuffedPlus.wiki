@@ -27,17 +27,6 @@
 
 **Description:** Basic golden handcuffs.
 
-
-## Emerald Cuffs
-<img width="358" height="172" alt="EmeraldCuffRecipe" src="https://github.com/user-attachments/assets/8e331452-9976-4220-bac0-07f30121b43b" />
-<img width="358" height="172" alt="EmeraldKeyRecipe" src="https://github.com/user-attachments/assets/227ff305-c5eb-4b76-9910-f84f2a8a4668" />
-
-**Durability:** 1200
-
-**How to remove**: Emerald Cuffs Key
-
-**Description:** Basic emerald handcuffs.
-
 ## Diamond Cuffs
 <img width="358" height="172" alt="DiamondCuffsRecipe" src="https://github.com/user-attachments/assets/f9b98a01-db8a-42d3-b688-0a1cd6515ed8" />
 <img width="358" height="172" alt="DiamondKeyRecipe" src="https://github.com/user-attachments/assets/ed538349-c7a0-4251-a756-c700f1ba68b3" />
@@ -85,11 +74,16 @@
 
 **Description:** Hazard Tape
 
+# Police Uniform
+
+Shift right click with a police uniform in hand to put on yourself.
+
+Shift + right click with an empty hand while wearing a police uniform to take it off yourself.
 
 
 # Jumpsuits
 
-Shift + right click with a jumpsuit in your hand to put a jumpsuit on yourself.
+Shift + right click with a jumpsuit in your hand to put it on yourself.
 
 Shift + right click with an empty hand while wearing a jumpsuit to take it off yourself.
 
