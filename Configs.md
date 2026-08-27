@@ -1,6 +1,6 @@
 # Important Info
 
-THIS PAGE IS NOT FINISHED
+**THIS PAGE IS NOT FINISHED AND MAY CONTAIN THINGS THAT AREN'T IN THE MOD YET OR NOT TRUE**
 
 **Note that only config options added by the **addon cuffed+** are listed here options added by the base mod (cuffed) are _not_ included**
 
@@ -31,7 +31,7 @@ Extra Description:
 
 ## Can Prisoners Attack Players Without A Role
 
-Options: **true**, **false**
+Options: `true`, `false`
 
 Config File Description: Can Prisoners Attack Players Without A Role
 
@@ -55,7 +55,7 @@ Detailed Description:
 
 ## Show Info Messages
 
-Options:
+Options: `true`, `false`
 
 Config File Description:
 
@@ -64,7 +64,7 @@ Detailed Description:
 
 ## Show Success Messages
 
-Options:
+Options: _`true`_, `false`
 
 Config File Description:
 
@@ -73,7 +73,7 @@ Detailed Description:
 
 ## Show Fail Messages
 
-Options: **false**, **true**
+Options: _`true`_, `false`
 
 Config File Description:
 
@@ -204,7 +204,6 @@ Options:
 Config File Description:
 
 Detailed Description:
-
 
 
 
