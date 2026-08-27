@@ -1,16 +1,16 @@
 # Important Info
-**Note that only config options added by the addon cuffed+ are listed here options added by the base mod (cuffed) are _not_ included**
+### **Note that only config options added by the addon cuffed+ are listed here options added by the base mod (cuffed) are _not_ included**
 
-If the options of a setting are written in quotation marks the quotation marks must also be written in the config file
+### If the options of a setting are written in quotation marks the quotation marks must also be written in the config file
 
-The underlined option is the default option used in to config.
+### The option written in _italic_ is the default option used in to config.
 
 
 
 # General Settings
 
 ### Keep Locked Gear On Death
-Options: **true**, **false**
+Options: _**true**_, **false**
 
 Config File Description: Locked jumpsuits wont drop on death even if keepInventory gamerule is turned off
 
