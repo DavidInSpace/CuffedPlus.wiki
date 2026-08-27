@@ -7,25 +7,119 @@ If the options of a setting are written in quotation marks the quotation marks m
 ### Keep Locked Gear On Death
 Options: **true**, **false**
 
+Config File Description: Locked jumpsuits wont drop on death even if keepInventory gamerule is turned off
+
+Detailed Description:
+
+
+## Players Attack Behavior
+
+Options:
+
 Config File Description:
 
 Detailed Description:
 
-## Players Attack Behavior
+
 ## Can Prisoners Attack Players Without A Role
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
 ## Prisoners Attack Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
 ##  Allow Breaking Time Locked Restraints
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
 ## Show Info Messages
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Show Success Messages
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Show Fail Messages
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Put Players In Creative Mode When Antigod Restraints Time Lock Runs Out
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 
 # Prefix Settings
 
 ## Show Role Prefix
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Role Prefix Bold
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Prisoner Role Prefix
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Officer Role Prefix
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 
 
 # Player Settings
@@ -34,26 +128,125 @@ Detailed Description:
 ## Other Players Ankle Monitor Behavior
 
 ## Players Own Jumpsuit Lock Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Players Own Ankle Monitor Lock Behavior
 
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
+
 ## Other Players Jumpsuit Lock Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Players Ankle Monitor Lock Behavior
 
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
+
 ## Players Own Tracker Binding Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Players Tracker Binding Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 
 
 # Prisoner Settings
 
 ## Other Prisoners Jumpsuit Behavior
 
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Prisoners Ankle Monitor Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
 
 ## Prisoners Own Jumpsuit Lock Behavior
 ## Prisoners Own Ankle Monitor Lock Behavior
 
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Prisoners Jumpsuit Lock Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Prisoners Ankle Monitor Lock Behavior
 
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Prisoners Own Tracker Binding Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Prisoners Tracker Binding Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
