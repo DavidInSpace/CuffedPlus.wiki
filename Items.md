@@ -51,18 +51,6 @@
 
 **Description:** Basic netherite cuffs handcuffs.
 
-## Bedrock Cuffs
-<img width="358" height="172" alt="BedrockCuffsRecipe" src="https://github.com/user-attachments/assets/f6efcbd2-1145-48a0-8ae7-335cbe0a1278" />
-<img width="358" height="172" alt="BedrockKeyRecipe" src="https://github.com/user-attachments/assets/b909d3ae-2519-4bf2-b445-8134681fc763" />
-
-**Restraint Type:** Arm Restraint, Leg Restraint
-
-**Durability: 99999999** 
-
-**How to remove**: Bedrock Cuffs Key
-
-**Description:** Basic bedrock cuffs handcuffs.
-
 ## Hazard Tape
 <img width="358" height="172" alt="HazardTapeRecipe" src="https://github.com/user-attachments/assets/57a73fe6-ad98-46c2-b554-cf95ed048a4b" />
 
@@ -178,4 +166,8 @@ Here you can find what each item does and what attributes they have.
 
 Set the time for the time lock using **"/cuffed plus time_lock set [seconds] [minutes] [hours]**
 
-Right click a restraint on a player with the time
+Right click a restraint on a player with the time lock to set the time. While a restraint is time locked it can not be unlocked with its key or lockpicked
+
+There is a config setting to allow breaking time locked restraint but it is set to false by default
+
+You can set the time without using the time lock item by doing **"cuffed [Player] time_lock [RestraintType] [seconds] [minutes] [hours]
