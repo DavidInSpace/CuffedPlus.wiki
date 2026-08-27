@@ -1,5 +1,5 @@
 # Important Info
-### **Note that only config options added by the addon cuffed+ are listed here options added by the base mod (cuffed) are _not_ included**
+### **Note that only config options added by the **addon cuffed+** are listed here options added by the base mod (cuffed) are _not_ included**
 
 ### If the options of a setting are written in quotation marks the quotation marks must also be written in the config file
 
@@ -70,7 +70,7 @@ Detailed Description:
 
 ## Show Fail Messages
 
-Options:
+Options: **false**, **true**
 
 Config File Description:
 
@@ -79,7 +79,7 @@ Detailed Description:
 
 ## Put Players In Creative Mode When Antigod Restraints Time Lock Runs Out
 
-Options:
+Options: **false**, **true**
 
 Config File Description:
 
@@ -91,7 +91,7 @@ Detailed Description:
 
 ## Show Role Prefix
 
-Options:
+Options: **false**, **true**
 
 Config File Description:
 
@@ -100,7 +100,7 @@ Detailed Description:
 
 ## Role Prefix Bold
 
-Options:
+Options: **false**, **true**
 
 Config File Description:
 
@@ -109,7 +109,7 @@ Detailed Description:
 
 ## Prisoner Role Prefix
 
-Options:
+Options: "Write any text here" (Default: "[INMATE]")
 
 Config File Description:
 
@@ -118,7 +118,7 @@ Detailed Description:
 
 ## Officer Role Prefix
 
-Options:
+Options: "Write any text here" (Default: "[OFFICER]")
 
 Config File Description:
 
