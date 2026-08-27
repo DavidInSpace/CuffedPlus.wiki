@@ -109,6 +109,12 @@ Right click a player wearing an bound ankle monitor with the tracker which is bo
 
 <img width="358" height="172" alt="TrackerRecipe" src="https://github.com/user-attachments/assets/379868ba-2aa0-4418-9efe-846d9d13b682" />
 
+# Police Uniform
+
+There is currently 1 police uniform
+Shift + right click with a police uniform in your hand to put it on yourself
+#
+Shift + right click with an empty hand to take the police uniform off yourself
 
 # Modifiers
 
