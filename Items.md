@@ -8,7 +8,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 150
+**Durability:** 100
 
 **How to remove**: Wooden Cuffs Key
 
@@ -21,7 +21,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 50
+**Durability:** 35
 
 **How to remove**: Golden Cuffs Key
 
@@ -33,7 +33,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 1999
+**Durability:** 1500
 
 **How to remove**: Diamond Cuffs Key
 
@@ -45,7 +45,7 @@
 
 **Restraint Type:** Arm Restraint, Leg Restraint
 
-**Durability:** 2999
+**Durability:** 2200
 
 **How to remove**: Netherite Cuffs Key
 
