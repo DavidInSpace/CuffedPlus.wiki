@@ -1,5 +1,7 @@
 # Important Info
 
+THIS PAGE IS NOT FINISHED
+
 **Note that only config options added by the **addon cuffed+** are listed here options added by the base mod (cuffed) are _not_ included**
 
 If the options of a setting are written in quotation marks (") the quotation marks must also be written in the config file.
