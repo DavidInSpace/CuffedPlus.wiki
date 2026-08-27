@@ -103,7 +103,7 @@ Detailed Description:
 
 ## Role Prefix Bold
 
-Options: **false**, **true**
+Options: false, true
 
 Config File Description:
 
