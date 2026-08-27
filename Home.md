@@ -7,9 +7,11 @@
 [Modrinth](https://modrinth.com/mod/cuffedplus)
 
 ## Wiki Pages
-[Items](https://github.com/DavidInSpace/CuffedPlus/wiki/Items)
 
-[Configs](https://github.com/DavidInSpace/CuffedPlus/wiki/Configs)
-[Mechanics](https://github.com/DavidInSpace/CuffedPlus/wiki/Mechanics)
+For info about restraints, modifiers and other items go [here](https://github.com/DavidInSpace/CuffedPlus/wiki/Items)
 
-[Misc]
+For info about config options look [here](https://github.com/DavidInSpace/CuffedPlus/wiki/Configs)
+
+For info about mechanics go here [here](https://github.com/DavidInSpace/CuffedPlus/wiki/Mechanics)
+
+For info about all other stuff go here [Misc](https://github.com/DavidInSpace/CuffedPlus/wiki/Misc)
