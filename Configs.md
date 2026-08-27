@@ -5,12 +5,11 @@ If the options of a setting are written in quotation marks the quotation marks m
 # General Settings
 
 ### Keep Locked Gear On Death
-Options: **true**, **false** (bool)
+Options: **true**, **false**
 
 Config File Description:
 
 Detailed Description:
-
 
 ## Players Attack Behavior
 ## Can Prisoners Attack Players Without A Role
@@ -22,12 +21,26 @@ Detailed Description:
 ## Put Players In Creative Mode When Antigod Restraints Time Lock Runs Out
 
 # Prefix Settings
+
 ## Show Role Prefix
 ## Role Prefix Bold
 ## Prisoner Role Prefix
 ## Officer Role Prefix
 
+
 # Player Settings
+## Other Players Jumpsuit Behavior
+
+## Other Players Ankle Monitor Behavior
+
+## Players Own Jumpsuit Lock Behavior
+## Players Own Ankle Monitor Lock Behavior
+
+## Other Players Jumpsuit Lock Behavior
+## Other Players Ankle Monitor Lock Behavior
+
+## Players Own Tracker Binding Behavior
+## Other Players Tracker Binding Behavior
 
 
 # Prisoner Settings
