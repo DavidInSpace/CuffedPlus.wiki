@@ -248,7 +248,7 @@ Detailed Description:
 
 ## Other Prisoners Ankle Monitor Lock Behavior
 
-Options:
+Options: `"none"`, `"onlyLock"`, `"onlyUnlock"`, `"both"`
 
 Config File Description:
 
@@ -257,7 +257,7 @@ Detailed Description:
 
 ## Prisoners Own Tracker Binding Behavior
 
-Options:
+Options: `"none"`, `"onlyBind"`, `"onlyUnbind"`, `"both"`
 
 Config File Description:
 
@@ -266,7 +266,7 @@ Detailed Description:
 
 ## Other Prisoners Tracker Binding Behavior
 
-Options:
+Options: `"none"`, `"onlyBind"`, `"onlyUnbind"`, `"both"`
 
 Config File Description:
 
