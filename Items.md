@@ -170,8 +170,8 @@ Here you can find what each item does and what attributes they have.
 
 # Time Lock
 
-While holding the time lock in your hand use this command to set the time **"/cuffed plus time_lock set [seconds] [minutes] [hours]** 
+While holding the time lock in your hand use this command to set the time `/cuffed plus time_lock set [seconds] [minutes] [hours]`
 
 Right click a restraint on a player with the time lock to set the time. While a restraint is time locked it can not be unlocked with its key or lockpicked Neither can it be broken but this can be turned off in the config settings.
 
-You can set the time without using the time lock item by doing **"cuffed [Player] time_lock [RestraintType] [seconds] [minutes] [hours]"** (e.g. "/cuffed DavidInSpace time_lock Arm 0 10 0" would set a time lock on the arm restraint of DavidInSpace for 10 minutes)
+You can set the time without using the time lock item by doing `/cuffed [Player] time_lock [RestraintType] [seconds] [minutes] [hours]` (e.g. "/cuffed DavidInSpace time_lock Arm 0 10 0" would set a time lock on the arm restraint of DavidInSpace for 10 minutes)
