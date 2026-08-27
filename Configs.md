@@ -19,11 +19,11 @@ Detailed Description:
 
 ## Players Attack Behavior
 
-Options:
+Options: **"none"**, **"onlyPrisoners"**, **"onlyOfficers"**, _**"both"**_
 
 Config File Description: Who can players attack. players will always able to attack players without a role
 
-Detailed Description:
+Extra Description:
 
 
 ## Can Prisoners Attack Players Without A Role
