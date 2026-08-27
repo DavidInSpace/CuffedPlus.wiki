@@ -10,7 +10,7 @@
 # General Settings
 
 ### Keep Locked Gear On Death
-Options: **`true`**, `false`
+Options: _**`true`**_, `false`
 
 Config File Description: Locked jumpsuits wont drop on death even if keepInventory gamerule is turned off
 
