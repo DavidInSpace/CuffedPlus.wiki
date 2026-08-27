@@ -8,3 +8,5 @@
 [Items](https://github.com/DavidInSpace/CuffedPlus/wiki/Items)
 
 [Mechanics](https://github.com/DavidInSpace/CuffedPlus/wiki/Mechanics)
+
+[Config](https://github.com/DavidInSpace/CuffedPlus/wiki/Config)
