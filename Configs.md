@@ -1,6 +1,11 @@
+# Important Info
 **Note that only config options added by the addon cuffed+ are listed here options added by the base mod (cuffed) are _not_ included**
 
 If the options of a setting are written in quotation marks the quotation marks must also be written in the config file
+
+The underlined option is the default option used in to config.
+
+
 
 # General Settings
 
@@ -16,16 +21,16 @@ Detailed Description:
 
 Options:
 
-Config File Description:
+Config File Description: Who can players attack. players will always able to attack players without a role
 
 Detailed Description:
 
 
 ## Can Prisoners Attack Players Without A Role
 
-Options:
+Options: **true**, **false**
 
-Config File Description:
+Config File Description: Can Prisoners Attack Players Without A Role
 
 Detailed Description:
 
@@ -123,9 +128,24 @@ Detailed Description:
 
 
 # Player Settings
+
 ## Other Players Jumpsuit Behavior
 
+Options:
+
+Config File Description:
+
+Detailed Description:
+
+
 ## Other Players Ankle Monitor Behavior
+
+Options:
+
+Config File Description:
+
+Detailed Description:
+
 
 ## Players Own Jumpsuit Lock Behavior
 
