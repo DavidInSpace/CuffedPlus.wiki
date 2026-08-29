@@ -10,7 +10,7 @@
 
 For info about restraints, modifiers and other items go [here (Items wiki page)](https://github.com/DavidInSpace/CuffedPlus/wiki/Items)
 
-For info about config options look [here (Configs wiki page)](https://github.com/DavidInSpace/CuffedPlus/wiki/Configs)
+For info about config options look [here (Configs wiki page)](https://github.com/DavidInSpace/CuffedPlus/wiki/Configs) **UNFINISHED**
 
 For info about mechanics go here [here (Mechanics wiki page)](https://github.com/DavidInSpace/CuffedPlus/wiki/Mechanics)
 
